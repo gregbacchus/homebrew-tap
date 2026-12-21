@@ -3,20 +3,20 @@
 class Paua < Formula
   desc "Colourful terminal for GNOME"
   homepage "https://github.com/gregbacchus/paua-terminal"
-  version "0.2.10"
+  version "0.3.0"
 
   license "MIT"
 
   depends_on :linux
 
   on_intel do
-    url "https://github.com/gregbacchus/paua-terminal/releases/download/v0.2.10/paua-0.2.10-linux-x86_64.tar.gz"
-    sha256 "afb2e83e293f8192acde69b7807161bc05299e4f677bae8c9112d5401dfb835a"
+    url "https://github.com/gregbacchus/paua-terminal/releases/download/v0.3.0/paua-0.3.0-linux-x86_64.tar.gz"
+    sha256 "09d000bcc5d2c5d9be945dcb1ed728d1d21a1688cc8aaddbb09b8db235487107"
   end
 
   on_arm do
-    url "https://github.com/gregbacchus/paua-terminal/releases/download/v0.2.10/paua-0.2.10-linux-aarch64.tar.gz"
-    sha256 "11aeaca428841d83040d109f1a97136c49a7ea2e4e07f19d3c88b94a3546f00f"
+    url "https://github.com/gregbacchus/paua-terminal/releases/download/v0.3.0/paua-0.3.0-linux-aarch64.tar.gz"
+    sha256 "7315ab04f213d4cd08f913e7f554d994f9d51812f4c329a2666d2d84b7b47851"
   end
 
   def install
