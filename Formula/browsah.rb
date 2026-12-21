@@ -3,20 +3,20 @@
 class Browsah < Formula
   desc "Web browser: GTK4 shell around Chromium (CEF), native Wayland"
   homepage "https://github.com/gregbacchus/browsah"
-  version "0.11.2"
+  version "0.11.3"
 
   license "MIT"
 
   depends_on :linux
 
   on_intel do
-    url "https://github.com/gregbacchus/browsah/releases/download/v0.11.2/browsah-0.11.2-linux-x86_64.tar.gz"
-    sha256 "fadf619d9ce0b04c4186c1f803b978d16ff6b717c1c9c0185173f438536017ce"
+    url "https://github.com/gregbacchus/browsah/releases/download/v0.11.3/browsah-0.11.3-linux-x86_64.tar.gz"
+    sha256 "0efc9a2d994e8c4caae1bd3ede8e3221ddcaf9a0607b67ab8d5d9587a77617cf"
   end
 
   on_arm do
-    url "https://github.com/gregbacchus/browsah/releases/download/v0.11.2/browsah-0.11.2-linux-aarch64.tar.gz"
-    sha256 "7ce8553f8298c003386c90d033bcc5f7bc478f8468ac6032a4326f8c5d0ea384"
+    url "https://github.com/gregbacchus/browsah/releases/download/v0.11.3/browsah-0.11.3-linux-aarch64.tar.gz"
+    sha256 "4ec9d42a0f9cc55080f4b5a9b33ece2b73c613918576b02e05ed40a0dc04154d"
   end
 
   def install
