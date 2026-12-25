@@ -1,25 +1,25 @@
 class BotMarshal < Formula
   desc "Egress firewall for AI agents"
   homepage "https://gregbacchus.github.io/bot-marshal/"
-  version "0.14.1"
+  version "0.15.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/gregbacchus/bot-marshal/releases/download/v0.14.1/marshal-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "8d008bb78c714133f2b58b8402bf734d74d85f69dfed79cfec853332ab32360a"
+      url "https://github.com/gregbacchus/bot-marshal/releases/download/v0.15.0/marshal-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "bf5dad9eba4ca320e712cbf5feb0bb1493e42e753a9306f600b1481b21980ff6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/gregbacchus/bot-marshal/releases/download/v0.14.1/marshal-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "de5c1e5402e210819e4faefc69604bbf2f5587e6228dabd7696c758ff32b2567"
+      url "https://github.com/gregbacchus/bot-marshal/releases/download/v0.15.0/marshal-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "999ee0457fdddd24d31ab3007538231148cedbd48fd94a5b9e5fa4342cbca2f4"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/gregbacchus/bot-marshal/releases/download/v0.14.1/marshal-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "1d57b7ecc60089f1c7b87c428e047c8ec497f1d957bf079c89b6dbdf1082696e"
+      url "https://github.com/gregbacchus/bot-marshal/releases/download/v0.15.0/marshal-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "1cc5783e2724f0682c26a86762692cb9ca38adba9cd5bb3f2609ae9b3ff3b93d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/gregbacchus/bot-marshal/releases/download/v0.14.1/marshal-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "216c32398999c725a50e2550624a88ffc90ac7647b7808854d20ba0d73bc50ee"
+      url "https://github.com/gregbacchus/bot-marshal/releases/download/v0.15.0/marshal-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "9c406ea7d3403a383c2318e5b6e801aefb53a14245db4787ba611b9d93f0c4a7"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
